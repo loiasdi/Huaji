@@ -1,20 +1,37 @@
-# 画迹 Huaji · 2.2
+# 画迹 Huaji · 把一张插画做成绘画延时视频
+
+画迹是一款 macOS 本地绘画延时工具。拖入一张插画，它会模拟从构图、起稿到上色、细化的过程，导出 30 fps 的 MP4 视频和四张可选的封面图。画迹不会上传或改写原图。
+
+Turn a single illustration into a simulated painting timelapse, locally on macOS.
+
+**还没有原图？** 可以先在 [PromptHub AI 提示词库](https://prompthub.xin/?utm_source=github&utm_medium=referral&utm_campaign=huaji&utm_content=readme_intro) 里找画风和构图灵感，或试试下方的[动漫插画示例](#动漫插画示例)。已有图片可以直接使用画迹，无需注册或联网。
 
 > **仅限个人非商业使用，禁止商用。** [查看完整许可](LICENSE)
 >
 > Personal, non-commercial use only. No commercial or organizational use.
-
-Turn a single illustration into a simulated painting timelapse, locally on macOS.
-
-画迹从一张成图推算绘制顺序，生成 30 fps 的 MP4 和四张可选的封面素材。整个过程在本机完成，不上传或改写原图。
-
-**这是模拟绘制，不是画师真实笔迹的回放。** 单张图片不包含原始图层和落笔记录。画迹先安排构图和起稿，再按画风选择勾线、分区铺色或逐层塑造明暗。镜头在抬笔间隙缩放、平移或旋转，最后回到全图。
 
 ## 下载安装
 
 [下载画迹 2.2 · Apple 芯片 Mac 版 DMG](https://github.com/loiasdi/Huaji/releases/download/v2.2.0/Huaji-2.2-AppleSilicon.dmg) · [版本说明与校验文件](https://github.com/loiasdi/Huaji/releases/tag/v2.2.0)
 
 需要 macOS 15.2 或更高版本。打开 DMG，将「画迹」拖入「应用程序」。无需安装 Python 或 Homebrew。应用使用本地临时签名，未经 Apple 公证。
+
+## 动漫插画示例
+
+用下面的提示词生成一张雨天街景，再把它做成 30 秒的绘画延时。留意黄雨衣和深蓝色店铺分别在什么时候上色。
+
+```text
+日系动漫插画，竖幅 3:4。雨后的蓝调时刻，
+一位穿柠檬黄雨衣的短发女孩站在街角，侧身回望，怀里抱着一束白色雏菊。
+深蓝色店铺在她身后，橱窗的暖光映在积水里。
+半身构图，人物轮廓清晰，赛璐璐平涂，阴影简洁，背景少量细节，无文字。
+```
+
+1. **准备插画**：把提示词粘贴到 [PromptHub AI 生图工作台](https://prompthub.xin/ai-image/studio?utm_source=github&utm_medium=referral&utm_campaign=huaji&utm_content=readme_example)，生成并下载一张插画。这一步使用在线服务；已有原图可跳过。
+2. **设置镜头**：将图片拖入画迹，选择「动漫平涂」「30 秒」，画布缩放选「自然」，勾选「缩放时允许旋转画布」。
+3. **导出视频和封面**：勾选「另存 4 张封面素材」，点击「开始生成」。在输出目录的 `封面素材/` 里，试着把起稿和成图左右拼接，做一张前后对比封面。
+
+**为什么视频里的笔顺和实际作画不同？** 单张成图没有图层和落笔记录，画迹只能推算绘制顺序，不能还原画师的真实笔迹。若原画靠色块和明暗塑造体积，不想看到过多勾线，可以把「动漫平涂」换成「插画厚涂」。
 
 ## 命令行快速开始
 
