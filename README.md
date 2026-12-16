@@ -10,6 +10,12 @@ Turn a single illustration into a simulated painting timelapse, locally on macOS
 
 **这是模拟绘制，不是画师真实笔迹的回放。** 单张图片不包含原始图层和落笔记录。画迹先安排构图和起稿，再按画风选择勾线、分区铺色或逐层塑造明暗。镜头在抬笔间隙缩放、平移或旋转，最后回到全图。
 
+## 下载安装
+
+[下载画迹 2.2 · Apple 芯片 Mac 版 DMG](https://github.com/loiasdi/Huaji/releases/download/v2.2.0/Huaji-2.2-AppleSilicon.dmg) · [版本说明与校验文件](https://github.com/loiasdi/Huaji/releases/tag/v2.2.0)
+
+需要 macOS 15.2 或更高版本。打开 DMG，将「画迹」拖入「应用程序」。无需安装 Python 或 Homebrew。应用使用本地临时签名，未经 Apple 公证。
+
 ## 命令行快速开始
 
 准备 Python 3.10 和支持 libx264、AAC 的 FFmpeg。以下命令在项目根目录执行。把示例图片路径换成自己的图片，输出目录必须尚不存在。
@@ -42,6 +48,8 @@ python3.10 -m venv .build/buildenv
 ```sh
 ./build.sh
 ```
+
+默认使用 imageio-ffmpeg 提供的编码器。要使用发布版的精简编码器，请从 Release 下载并解压编码器源码包，使用 `bash encoder-source/build-encoder.sh` 编译（需 pkg-config），再运行 `HUAJI_FFMPEG="/绝对路径/ffmpeg" ./build.sh`。
 
 每次构建都会创建独立的 `.build/run.*` 目录，其中包含 `staging/画迹.app` 和 `画迹-2.2-AppleSilicon.dmg`。应用内置绘图引擎和 FFmpeg，使用本地临时签名，未经 Apple 公证。
 

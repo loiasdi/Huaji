@@ -1,4 +1,4 @@
-import sys,sysconfig,shutil,subprocess
+import os,sys,sysconfig,shutil,subprocess
 from pathlib import Path
 from importlib import metadata
 d=Path('staging/画迹.app/Contents/Resources/Notices')
@@ -12,4 +12,5 @@ shutil.copyfile(Path(sysconfig.get_path('stdlib'))/'LICENSE.txt',d/'Python-LICEN
 for a in Path('/opt/homebrew/opt/ffmpeg').glob('COPYING.*'):
     shutil.copyfile(a,d/a.name)
 ff=d.parent/'Engine/ffmpeg'
-(d/'FFmpeg.txt').write_text('FFmpeg executable bundled via imageio-ffmpeg.\n'+subprocess.check_output([str(ff),'-version'],text=True)+subprocess.check_output([str(ff),'-L'],text=True,stderr=subprocess.STDOUT))
+origin='External FFmpeg executable.' if os.getenv('HUAJI_FFMPEG') else 'FFmpeg executable bundled via imageio-ffmpeg.'
+(d/'FFmpeg.txt').write_text(origin+'\n'+subprocess.check_output([str(ff),'-version'],text=True)+subprocess.check_output([str(ff),'-L'],text=True,stderr=subprocess.STDOUT))

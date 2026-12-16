@@ -18,7 +18,7 @@ cat > staging/使用说明.txt <<'TXT'
 默认保存位置：影片 → 画迹。每次新建一个文件夹，包含 MP4 和可选的四张封面图。
 这是从单张成图模拟的绘画延时，不是画师历史笔迹的回放。不会上传或修改原画。
 此包已内置绘图引擎与 FFmpeg，无需另外安装 Python 或 Homebrew。
-本地自用构建，采用临时签名，未经过 Apple 公证。第三方说明见应用包 Contents/Resources/Notices。
+采用本地临时签名，未经过 Apple 公证。第三方说明见应用包 Contents/Resources/Notices。
 TXT
 mkdir -p staging/.background
 python3 -B backdrop.py

@@ -2,7 +2,10 @@ from ds_store import DSStore
 from mac_alias import Alias
 from pathlib import Path
 r=Path('mnt').resolve()
-bg=Alias.for_file(str(r/'.background/layout.png')).to_bytes()
+alias=Alias.for_file(str(r/'.background/layout.png'))
+# Finder should use the installed volume, never the builder's mount point.
+alias.volume.posix_path=b'/Volumes/'+alias.volume.name
+bg=alias.to_bytes()
 with DSStore.open(str(r/'.DS_Store'),'w+') as ds:
     ds['.']['bwsp']={'ContainerShowSidebar':False,'ShowSidebar':False,'ShowTabView':False,'ShowToolbar':False,'ShowStatusBar':False,'ShowPathbar':False,'WindowBounds':'{{180, 160}, {640, 400}}','PreviewPaneVisibility':False}
     ds['.']['vSrn']=('long',1)
