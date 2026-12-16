@@ -10,7 +10,7 @@ fi
 export PATH="$envdir/bin:$PATH"
 run="$(mktemp -d "$root/.build/run.XXXXXX")"
 echo "本次构建目录：$run"
-cp src/*.swift src/*.py src/*.sh src/Info.plist src/requirements.txt "$run/"
+cp LICENSE src/*.swift src/*.py src/*.sh src/Info.plist src/requirements.txt "$run/"
 cd "$run"
 ln -s ../buildenv buildenv
 mkdir Huaji.iconset

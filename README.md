@@ -1,5 +1,9 @@
 # 画迹 Huaji · 2.2
 
+> **仅限个人非商业使用，禁止商用。** [查看完整许可](LICENSE)
+>
+> Personal, non-commercial use only. No commercial or organizational use.
+
 Turn a single illustration into a simulated painting timelapse, locally on macOS.
 
 画迹从一张成图推算绘制顺序，生成 30 fps 的 MP4 和四张可选的封面素材。整个过程在本机完成，不上传或改写原图。
@@ -55,4 +59,9 @@ python3.10 -m venv .build/buildenv
 
 ## 许可
 
-画迹的原创代码采用 [MIT 许可证](LICENSE)。仓库仅提供源码，不包含用户作品或预编译安装包。第三方组件（包括 FFmpeg 及其编码器）适用各自的许可证。重新分发构建产物前，请核对实际打包组件的授权与分发要求。
+画迹公开源码，采用自定义的[个人非商业使用许可](LICENSE)，不是允许商用的开源许可证。
+
+- **允许**：个人学习、修改、编译和自用，以及非商业分享自己有权发布的生成作品。
+- **禁止**：公司或团队使用、接单、广告推广、制作变现内容、提供在线服务、转售或再分发软件及修改版。
+
+本许可适用于随附该许可的版本，不追溯变更此前已授予的许可。FFmpeg 等第三方组件适用各自的许可证。

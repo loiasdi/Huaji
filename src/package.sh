@@ -5,12 +5,14 @@ cp Huaji.icns "$c/Resources/"
 plutil -replace CFBundleIconFile -string Huaji.icns Info.plist
 cp Info.plist "$c/"
 buildenv/bin/python -B notices.py
+cp LICENSE "$c/Resources/Notices/Huaji-LICENSE.txt"
 codesign -fs - staging/画迹.app
 codesign --verify --deep --strict --verbose=2 staging/画迹.app
 ln -sfn /Applications staging/Applications
 cat > staging/使用说明.txt <<'TXT'
 画迹 2.2  ·  Apple 芯片 Mac  ·  macOS 15.2 或更高版本
 
+许可：仅限个人非商业使用，禁止商用及组织使用。完整条款见应用包 Contents/Resources/Notices/Huaji-LICENSE.txt。
 安装：退出旧版，将「画迹」拖到「应用程序」，拷贝完成后推出磁盘镜像，再从「应用程序」打开。
 使用：拖入一张原画，选择绘画方式、时长和缩放，点「开始生成」。
 默认保存位置：影片 → 画迹。每次新建一个文件夹，包含 MP4 和可选的四张封面图。

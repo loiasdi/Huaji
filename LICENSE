@@ -1,21 +1,38 @@
-MIT License
+画迹（Huaji）个人非商业使用许可 1.0
+Huaji Personal Non-Commercial Use License 1.0
 
 Copyright (c) 2026 loiasdi
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+一、许可范围
+本许可适用于随附本许可的画迹原创代码、文档、资源及其编译版本（统称“本软件”）。
+在遵守下列条款的前提下，著作权人免费授予自然人一项非独占、不可转让、
+不可再许可的权利，仅供本人为非商业目的下载、复制、学习、修改、编译及运行本软件。
+副本和修改版须保留本许可及版权声明。
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+二、仅限个人使用，禁止商用
+本许可不授权公司、机构、团队或其他组织使用本软件，也不授权个人代表这些主体
+或为其业务使用本软件。禁止将本软件或其修改版直接或间接用于商业目的，包括
+但不限于接单交付、付费服务、广告推广、变现内容制作以及集成到商业产品中。
+不得出售、出租、再许可、再分发本软件或其修改版，亦不得将其作为服务提供给他人。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+三、作品与第三方组件
+在拥有必要权利的前提下，个人可以非商业方式分享使用本软件生成的作品。
+本许可不主张对用户输入或输出作品的所有权。第三方组件受各自的许可约束，
+不适用本许可的限制。
+
+四、权利保留
+本许可不限制适用法律不得排除的权利，也不限制 GitHub 服务条款允许的站内查看
+及创建分支副本（Fork）。未明确授予的权利均予保留。本许可不追溯变更此前
+已授予的许可。违反本许可时，本许可授予的权利自动终止。
+
+五、免责声明
+在适用法律允许的最大范围内，本软件按现状提供，不提供任何明示或默示担保。
+著作权人不对使用或无法使用本软件造成的损失承担责任。
+
+English summary (the Chinese terms above govern):
+Individuals may study, copy, modify, build and run Huaji solely for their own
+personal, non-commercial use. Keep this license and the copyright notice.
+No organizational use, commercial use, redistribution, sublicensing or hosting
+as a service. Paid work, advertising and monetized content are not permitted.
+You may share your own outputs non-commercially. Third-party licenses, rights
+under GitHub's terms and previously granted licenses are unaffected.
